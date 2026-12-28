@@ -287,7 +287,7 @@ multi-tenant-messaging-starter/
 npm test
 ```
 
-`npm test` runs `tsx --test --test-concurrency=1 tests/*.test.ts` against an in-memory SQLite database and a fake Sent client, so it never calls the Sent API. The runner must report 1548 tests on SQLite and 1550 on Postgres 14, all passing (two tests only run on Postgres). Set `TEST_DATABASE_URL` to run the suite against the Postgres store. The Postgres tests empty the tables of that database, so use a throwaway one:
+`npm test` runs `tsx --test --test-concurrency=1 tests/*.test.ts` against an in-memory SQLite database and a fake Sent client, so it never calls the Sent API. The runner must report 1554 tests on SQLite and 1556 on Postgres 14, all passing (two tests only run on Postgres). Set `TEST_DATABASE_URL` to run the suite against the Postgres store. The Postgres tests empty the tables of that database, so use a throwaway one:
 
 ```bash
 TEST_DATABASE_URL=postgresql://postgres:postgres@localhost:5432/platform_test npm test
